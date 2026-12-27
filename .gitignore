@@ -1,0 +1,8 @@
+# Keep client data out of the repo
+*.xlsx
+*.xls
+*.csv
+*.pdf
+!codes/starter_codes.csv
+!examples/sample_*.csv
+__pycache__/
