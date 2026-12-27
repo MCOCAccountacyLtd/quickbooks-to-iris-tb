@@ -1,0 +1,23 @@
+Example Builders Ltd,,
+Trial Balance,,
+"As of 31 Mar, 2026",,
+,,
+Account Name,Debit,Credit
+Current Account,"12,450.00",
+Debtors,"3,200.00",
+CIS suffered,"9,000.00",
+Van:Cost,"15,000.00",
+Van:Acc Depreciation B/F,,"3,000.00"
+Van:Depreciation for the year,,"3,000.00"
+VAT Control,,"1,850.00"
+Director's current account,,"4,250.00"
+Ordinary share capital,,100.00
+Retained Earnings,,"6,000.00"
+CIS income standard (20%),,"45,000.00"
+Materials,"14,500.00",
+Tools,0.00,
+Depreciation,"3,000.00",
+Insurance,"1,100.00",
+Accountancy fees,"1,200.00",
+Motor running expenses,"3,750.00",
+TOTAL,"63,200.00","63,200.00"
